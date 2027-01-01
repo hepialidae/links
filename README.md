@@ -1,15 +1,8 @@
 # Retro Pink Style Linktree-like Website
 
-## Introduction
+## Description
 
-I originally started this project as my friend says she has forgotten her Linktree credentials, thus the access to her account. Therefore, I wanted to build her an alternative to Linktree, which she would have full control over the site as well.
-
-
-## Demonstration
-
-Here's the ~information about the Mercedes CLR GTR~ demonstration GIF of the website! It has an on-load animation, as well as some hover effects (but I decided to show only the load animation cause I want to leave the hover part for you to discover yourself!).
-
-![Demo GIF](../assets/demo.gif?raw=true)
+This is my personal website, built for me by my good friend [Air Li](https://github.com/AirLi1507)!
 
 ## Tech Stacks
 
